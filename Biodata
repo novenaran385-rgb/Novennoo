@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Diri</title>
+    <style>
+        /* Reset dan gaya dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: silver;
+            text-decoration: Bold;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #4CAF50;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        #home {
+            background: #f0f0f0;
+            text-align: center;
+        }
+
+        #profil {
+            background: #ffffff;
+        }
+
+        #kontak {
+            background: #f9f9f9;
+        }
+
+        footer {
+            background: #333;
+            color: silver;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        img.profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Selamat Datang di Biodata Saya</h1>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profil">Profil</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <section id="home">
+        <img src="https://via.placeholder.com/150" alt="Foto Profil" class="profile-img">
+        <h2>Halo, Saya Novenn</h2>
+        <p>Seorang pelajar yang memiliki minat dalam Malas tau.</p>
+    </section>
+
+    <section id="profil">
+        <h2>Profil</h2>
+        <ul>
+            <li><strong>Nama:</strong> Novenno</li>
+            <li><strong>Tempat, Tanggal Lahir:</strong> Texas</li>
+            <li><strong>Jenis Kelamin:</strong> Laki-laki</li>
+            <li><strong>Alamat:</strong> Texas Block M</li>
+            
+            <li><strong>Hobi:</strong> Merampok</li>
+        </ul>
+    </section>
+
+    <section id="kontak">
+        <h2>Kontak</h2>
+        <p><strong>Email:</strong> Zxz777@email.com</p>
+        <p><strong>Telepon:</strong> +62822kapan kita ber2</p>
+        <p><strong>Media Sosial:</strong></p>
+        <ul>
+            <li><a href="#" target="_blank">@Novennn17</a></li>
+            <li><a href="#" target="_blank">-</a></li>
+            <li><a href="#" target="_blank">-</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Novenno. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
